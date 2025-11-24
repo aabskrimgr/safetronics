@@ -1,4 +1,4 @@
-# SafeTonics - Smart Helmet Monitoring Dashboard
+# SafeTronics - Smart Helmet Monitoring Dashboard
 
 A comprehensive web-based dashboard for real-time monitoring of industrial worker safety through smart helmet IoT devices. This system integrates multiple sensors (pulse oximeter, temperature, motion sensors) with database-driven health tracking to ensure worker safety in industrial environments.
 
